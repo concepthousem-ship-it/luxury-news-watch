@@ -4,7 +4,7 @@ A small news-monitoring agent for a luxury beauty and fashion creator. It reads 
 
 ## Today's run (30 Dec 2026)
 
-40 new stories from WWD Beauty, WWD Fashion, Allure and Fashionista; 9 above the brand-fit threshold of 60. This run used dry-run mode (keyword scoring, no Claude calls, 0 tokens). Full output: [sample/sample digest dry run.md](sample/sample%20digest%20dry%20run.md), or open [sample/sample digest dry run.html](sample/sample%20digest%20dry%20run.html) in a browser.
+40 new stories from WWD Beauty, WWD Fashion, Allure and Fashionista; 9 above the brand-fit threshold of 60. This run used dry-run mode (keyword scoring, no Claude calls, 0 tokens). Full output: [sample/sample digest dry run.md](sample/sample%20digest%20dry%20run.md), or see it live at https://luxury-news-watch.edgeone.dev
 
 | Fit | Story | Source |
 |---|---|---|
