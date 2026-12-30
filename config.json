@@ -1,0 +1,39 @@
+{
+  "brand": {
+    "name": "Example luxury beauty creator",
+    "description": "A luxury beauty and fashion creator who reviews high-end skincare, fragrance and makeup and covers luxury fashion moments.",
+    "audience": "Women 25-45 who buy prestige beauty and follow luxury fashion on Instagram and TikTok.",
+    "interests": ["prestige skincare launches", "fragrance houses and new scents", "luxury fashion house news", "red carpet beauty", "creator and live-shopping trends", "Sephora and Ulta launches"],
+    "avoid": ["budget dupes", "job listings", "politics", "salary stories"],
+    "avoid_keywords": ["is hiring", "salaries", "pay the most", "protest"],
+    "voice": "Warm, knowing, polished; insider but never snobby."
+  },
+  "feeds": [
+    {"key": "wwd-beauty", "name": "WWD Beauty", "url": "https://wwd.com/beauty-industry-news/feed/"},
+    {"key": "wwd-fashion", "name": "WWD Fashion", "url": "https://wwd.com/fashion-news/feed/"},
+    {"key": "allure", "name": "Allure", "url": "https://www.allure.com/feed/rss"},
+    {"key": "fashionista", "name": "Fashionista", "url": "https://fashionista.com/.rss/excerpt/"}
+  ],
+  "max_items_per_feed": 15,
+  "fit_threshold": 60,
+  "daily_token_cap": 60000,
+  "claude": {
+    "screen_model": "claude-haiku-5-5",
+    "screen_effort": "low",
+    "screen_max_tokens": 4000,
+    "screen_batch_size": 25,
+    "brief_model": "claude-opus-5-6",
+    "brief_effort": "low",
+    "brief_max_tokens": 6000,
+    "max_briefs": 8,
+    "refusal_fallbacks": true
+  },
+  "dry_run_keywords": {
+    "fragrance": 35, "perfume": 35, "scent": 25, "skincare": 30, "skin care": 30, "retinol": 30,
+    "sephora": 30, "ulta": 25, "launch": 20, "red carpet": 30, "golden globes": 30,
+    "luxury": 25, "creative director": 30, "brand ambassador": 30, "tiktok shop": 30,
+    "live selling": 30, "live-selling": 30, "creator": 20, "haus labs": 25, "burberry": 20,
+    "ferragamo": 20, "tory burch": 20, "chloé": 20, "isabel marant": 20, "makeup": 20,
+    "blush": 15, "mascara": 15, "serum": 15, "hair": 10, "beauty": 15
+  }
+}
