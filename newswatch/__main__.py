@@ -10,6 +10,7 @@ from pathlib import Path
 from .budget import BudgetExceeded, TokenBudget
 from .digest import render
 from .feeds import fetch_feed, load_feed_file
+from .html import render_html
 from .scorer import ClaudeScorer, KeywordScorer
 from .slack import post_top_picks
 from .store import SeenStore
@@ -74,7 +75,10 @@ def main(argv: list[str] | None = None) -> int:
     out.mkdir(parents=True, exist_ok=True)
     path = out / f"digest {datetime.now(timezone.utc).strftime('%Y-%m-%d %H%M%S')}.md"
     path.write_text(digest, encoding="utf-8")
-    print(f"Digest written: {path}")
+    page = render_html(scored, threshold, scorer.name, stats, budget.run_calls,
+                       budget.daily_cap, budget.used_today(), args.dry_run)
+    path.with_suffix(".html").write_text(page, encoding="utf-8")
+    print(f"Digest written: {path} (and .html)")
 
     picks = sorted((s for s in scored if s.score >= threshold), key=lambda s: s.score, reverse=True)
     if post_top_picks(picks):
